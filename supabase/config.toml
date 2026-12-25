@@ -1,0 +1,2 @@
+[functions.mom-push]
+verify_jwt = false

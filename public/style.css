@@ -1,0 +1,36 @@
+:root{color-scheme:dark;--bg:#1d1226;--panel:#2c1d38;--ink:#fff;--soft:#d9cbe3;--yel:#f6c833;--dark:#24142e;
+--top:env(safe-area-inset-top,0px);--bot:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 22px/1.35 Outfit,"Trebuchet MS",sans-serif;overflow-x:clip}
+main{max-width:600px;min-height:100dvh;margin:auto;padding:calc(20px + var(--top)) 16px calc(40px + var(--bot));display:flex;flex-direction:column;gap:16px}
+h1,h2,p{margin:0;font-weight:600;line-height:1.15}
+h1{font-size:28px}h2{font-size:36px;overflow-wrap:anywhere}
+p{font-weight:400;line-height:1.35;overflow-wrap:anywhere}
+.soft{color:var(--soft)}
+button,input{font:inherit;color:inherit}
+button{border:0;border-radius:20px;min-height:64px;padding:12px 20px;background:var(--panel);cursor:pointer;font-weight:600;touch-action:manipulation}
+button:focus-visible,input:focus-visible{outline:4px solid #fff;outline-offset:3px}
+.go{background:var(--yel);color:var(--dark);font-size:26px;min-height:76px}
+.row{display:flex;gap:12px;align-items:center;justify-content:space-between}
+.row>button{flex:1}.row>.fit{flex:none}.row>span{overflow-wrap:anywhere}
+.next{margin:0 -16px;padding:24px 16px;background:var(--panel);display:grid;gap:14px}
+.tip{padding:20px;border:3px solid var(--yel);border-radius:26px;display:grid;gap:14px}
+.card{position:relative;overflow:hidden;min-height:132px;padding:20px 18px 20px 124px;text-align:left;border-radius:26px;display:block;width:100%;background:var(--c);color:var(--t)}
+.card b{display:block;font-size:30px;line-height:1.1;font-weight:600}
+.card span{display:block;margin-top:8px;font-weight:500}
+.card svg{position:absolute;left:-18px;top:50%;width:124px;height:124px;margin-top:-62px;opacity:.5}
+svg{fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.step{display:flex;gap:14px;align-items:center;text-align:left;width:100%;min-height:80px}
+.step i{flex:none;width:36px;height:36px;border:3px solid currentColor;border-radius:50%;display:grid;place-items:center}
+.step.d{color:var(--soft)}.step.d span{text-decoration:line-through}
+.step span{flex:1;overflow-wrap:anywhere}.step em{font-style:normal;flex:none}
+form{display:grid;gap:12px}
+input{width:100%;min-height:68px;border:3px solid var(--soft);border-radius:18px;background:var(--bg);padding:10px 16px}
+#focus{position:fixed;inset:0;background:var(--c);color:var(--t);overflow:auto}
+#gone{position:absolute;inset:0 0 auto;background:#0003}
+#focus>div:last-child{position:relative;max-width:600px;min-height:100%;margin:auto;padding:calc(28px + var(--top)) 20px calc(28px + var(--bot));display:flex;flex-direction:column;gap:16px}
+#clock{font-size:clamp(96px,31vw,176px);line-height:1;font-weight:600;font-variant-numeric:tabular-nums;margin:auto 0;text-align:center}
+#clock.ask{font-size:52px}
+#focus button{background:var(--dark);color:#fff}#focus .go{background:#fff;color:var(--dark)}
+ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}li{font-weight:400;overflow-wrap:anywhere}
